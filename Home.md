@@ -38,8 +38,11 @@ Aquí encontrarás toda la información necesaria para instalar, entender, contr
 source venv/bin/activate
 
 3. Instala dependencias:
+
 ```pip install -r requirements.txt
 
+
+---
 4. Otros
 🖼️ Procesamiento de imágenes
 El usuario sube una imagen.
