@@ -40,7 +40,7 @@ source venv/bin/activate
 3. Instala dependencias:
 ```pip install -r requirements.txt
 
-
+4. Otros
 🖼️ Procesamiento de imágenes
 El usuario sube una imagen.
 El backend (o frontend) llama a la API externa para remover el fondo.
