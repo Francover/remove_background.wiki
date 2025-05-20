@@ -9,7 +9,9 @@ Aquí encontrarás toda la información necesaria para instalar, entender, contr
 
 - **Python (Flask):** Backend y frontend clásico.
 - **React:** Frontend moderno con componentes.
-- **Vanilla JS:** Lógica pura sin frameworks.
+- **Vanilla JS:** Sin frameworks de UI, pero usando 
+      [Vite](https://vitejs.dev/) como entorno de desarrollo y build para aprovechar hot reload, SASS y módulos modernos. En producción, los archivos se sirven con 
+      [Express](https://expressjs.com/) (solo como servidor estático).
 
 ---
 
