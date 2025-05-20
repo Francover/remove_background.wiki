@@ -42,20 +42,23 @@ pip install -r requirements.txt
 
 
 ---
-4. Otros
-🖼️ Procesamiento de imágenes
+
+##🖼️ Procesamiento de imágenes
 El usuario sube una imagen.
 El backend (o frontend) llama a la API externa para remover el fondo.
 En la versión Python, se puede aplicar un fondo personalizado usando Pillow.
 El usuario puede descargar la imagen procesada.
 
+---
 
-🎨 Personalización de estilos
+##🎨 Personalización de estilos
 Los estilos se gestionan con SASS/SCSS.
 Puedes modificar los colores y gradientes en los archivos .scss.
 Compila los estilos antes de ejecutar el servidor.
 
-❓ Preguntas frecuentes
+---
+
+##❓ Preguntas frecuentes
 ¿Cómo cambio el fondo por defecto?
 Edita la función de fondo en el backend (Python) o en el frontend (JS/React).
 
