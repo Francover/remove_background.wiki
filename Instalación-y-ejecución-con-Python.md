@@ -24,9 +24,9 @@
 
     * Si no tienes requirements.txt, instala manualmente:
 
-        ```
-        pip install flask pillow requests
-        ```
+    ```
+    pip install flask pillow requests
+    ```
 
 4. Instala las herramientas para compilar assets (si usas SASS y esbuild para JS):
     * Node.js y npm deben estar instalados.
