@@ -33,8 +33,8 @@ Aquí encontrarás toda la información necesaria para instalar, entender, contr
    cd remove-background-w-Python
 
 2. Crea y activa un entorno virtual:
-
-```python3 -m venv venv
+```bash
+python3 -m venv venv
 source venv/bin/activate
 
 3. Instala dependencias:
