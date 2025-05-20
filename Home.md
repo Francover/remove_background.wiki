@@ -28,6 +28,7 @@ Aquí encontrarás toda la información necesaria para instalar, entender, contr
 ## ⚙️ Instalación y ejecución
 
 ### Python (Flask)
+[Python](https://github.com/Francover/remove_background/wiki/Instalaci%C3%B3n-y-ejecuci%C3%B3n-con-Python).
 
 ---
 
